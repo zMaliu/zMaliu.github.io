@@ -4,7 +4,10 @@ zMaliu 的个人主页源码。纯静态站点，零构建、零依赖。
 
 **在线访问：<https://zmaliu.github.io>**
 
-![主页预览](assets/img/preview.png)
+<p align="center">
+  <img src="assets/img/preview.png" alt="桌面端预览" width="72%" />
+  <img src="assets/img/preview-mobile.png" alt="移动端预览" width="22%" />
+</p>
 
 - 技术栈：手写 HTML / CSS / JavaScript
 - 托管：GitHub Pages（`main` 分支根目录）
