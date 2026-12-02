@@ -9,7 +9,7 @@ zMaliu 的个人主页源码。纯静态站点，零构建、零依赖。
   <img src="assets/img/preview-mobile.png" alt="移动端预览" width="22%" />
 </p>
 
-- 设计：暖纸色底、衬线大标题、细分割线，单一赭色点缀
+- 设计：浅色底、几何无衬线大标题、圆角胶囊元素，青绿点缀 + 柔和色块
 - 技术栈：手写 HTML / CSS / JavaScript，零构建零依赖
 - 托管：GitHub Pages（`main` 分支根目录）
 - 无障碍：语义化结构、键盘可达、跳过导航、`prefers-reduced-motion` 适配
@@ -39,8 +39,8 @@ python3 -m http.server 8000
 
 | 想改什么 | 改哪里 |
 | --- | --- |
-| 文案、项目列表、技术栈 | `index.html` 对应区块 |
-| 主色、字体、留白 | `assets/css/style.css` 顶部变量（`--accent` / `--serif` / `--pad`） |
+| 文案、项目列表 | `index.html` 对应区块 |
+| 主色、字体、留白 | `assets/css/style.css` 顶部变量（`--accent` / `--sans` / `--pad`） |
 | 头像与 favicon | `assets/img/` |
 | 导航链接 | `index.html` 中 `#nav` |
 
