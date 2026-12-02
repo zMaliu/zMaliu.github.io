@@ -2,9 +2,13 @@
 
 zMaliu 的个人主页源码。纯静态站点，零构建、零依赖。
 
-- 在线访问：<https://zmaliu.github.io>
+**在线访问：<https://zmaliu.github.io>**
+
+![主页预览](assets/img/preview.png)
+
 - 技术栈：手写 HTML / CSS / JavaScript
 - 托管：GitHub Pages（`main` 分支根目录）
+- 无障碍：语义化结构、键盘可达、跳过导航、`prefers-reduced-motion` 适配
 
 ## 本地预览
 
