@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>zMaliu · AI 工具与远程协作</title>
+  <meta name="description" content="zMaliu 的个人主页：专注 AI 工具链、远程协作与数学应用。开源项目包括 ppt-skill、MLremote、Karo、DeltaScope 与 cat_divide。">
+  <meta name="author" content="zMaliu">
+  <meta name="theme-color" content="#06070b">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/avatar.png">
+  <link rel="canonical" href="https://zmaliu.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="zMaliu">
+  <meta property="og:title" content="zMaliu · AI 工具与远程协作">
+  <meta property="og:description" content="用工程，把想法变成真正可用的工具。AI 工具链 · 远程协作 · 数学应用。">
+  <meta property="og:url" content="https://zmaliu.github.io/">
+  <meta property="og:image" content="https://zmaliu.github.io/assets/img/avatar.png">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "zMaliu",
+    "url": "https://zmaliu.github.io/",
+    "image": "https://zmaliu.github.io/assets/img/avatar.png",
+    "sameAs": ["https://github.com/zMaliu"],
+    "description": "专注 AI 工具链、远程协作与数学应用的开发者。"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <header class="site-header" id="header">
+    <nav class="nav container" aria-label="主导航">
+      <a class="brand" href="#home" aria-label="zMaliu 首页">
+        <span class="brand-mark">z</span>
+        <span class="brand-text">Maliu</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="打开菜单">
+        <span></span><span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#about">关于</a>
+        <a href="#projects">项目</a>
+        <a href="#stack">技术栈</a>
+        <a href="#contact">联系</a>
+        <a class="nav-github" href="https://github.com/zMaliu" target="_blank" rel="noopener" aria-label="在 GitHub 上打开 zMaliu">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="pulse-dot"></span>PORTFOLIO · 2026</p>
+          <h1 class="reveal" style="--d:60ms">zMaliu<span class="grad-dot">.</span></h1>
+          <p class="tagline reveal" style="--d:120ms">用工程，把想法变成<strong>真正可用的工具</strong>。</p>
+          <p class="hero-desc reveal" style="--d:180ms">
+            专注 AI 工具链、远程协作与数学应用。维护可编辑演示文稿技能
+            <a href="https://github.com/zMaliu/ppt-skill" target="_blank" rel="noopener">ppt-skill</a>、
+            SSH 与远程桌面工作台
+            <a href="https://github.com/zMaliu/MLremote" target="_blank" rel="noopener">MLremote</a>，
+            也在做面向学习场景的微信小程序。
+          </p>
+          <p class="rotator-line reveal" style="--d:240ms">
+            <span class="rotator-label">正在构建</span>
+            <span class="rotator" id="rotator">AI 演示文稿技能</span>
+          </p>
+          <div class="hero-actions reveal" style="--d:300ms">
+            <a class="btn btn-primary" href="#projects">
+              查看项目
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/zMaliu" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              GitHub
+            </a>
+          </div>
+
+          <dl class="stats reveal" style="--d:380ms">
+            <div class="stat"><dt>公开项目</dt><dd><span class="stat-num" data-count="5">5</span></dd></div>
+            <div class="stat"><dt>MIT 开源</dt><dd><span class="stat-num" data-count="2">2</span></dd></div>
+            <div class="stat"><dt>星标</dt><dd><span class="stat-num" data-count="3">3</span><span class="star">★</span></dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal" style="--d:200ms">
+          <div class="avatar-wrap">
+            <div class="glow-ring" aria-hidden="true"></div>
+            <div class="orbit orbit-a" aria-hidden="true"><span></span></div>
+            <div class="orbit orbit-b" aria-hidden="true"></div>
+            <div class="avatar-frame">
+              <img src="assets/img/avatar.png" alt="zMaliu 的头像" width="420" height="420" fetchpriority="high">
+            </div>
+            <span class="float-chip chip-1" aria-hidden="true"><i class="dot py"></i>Python</span>
+            <span class="float-chip chip-2" aria-hidden="true"><i class="dot ts"></i>TypeScript</span>
+            <span class="float-chip chip-3" aria-hidden="true"><i class="dot flask"></i>Flask</span>
+            <span class="float-chip chip-4" aria-hidden="true"><i class="dot electron"></i>Electron</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint" aria-hidden="true"><span></span>SCROLL</div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">ABOUT / 关于</p>
+          <h2>把复杂问题拆成可交付的模块</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              我的项目大多围绕同一个问题展开：<strong>如何让工具真正被用起来</strong>。
+              ppt-skill 把演示文稿生成拆解成可编辑的 PPTD 项目，再导出真实 PPTX；
+              MLremote 把 SSH、远程桌面与 SFTP 整合进一个 Electron 工作台。
+            </p>
+            <p>
+              另一条线索是学习与数学场景。DeltaScope（观微元）用 Flask + 微信小程序承载数学学习、
+              每周一题与知识图谱；cat_divide（云护萌）用 Milvus 向量检索做校园流浪猫的识别与管理。
+            </p>
+            <p>
+              习惯先写清规格与排期，再做工程实现 —— Karo 的 57 项功能规格书，
+              就是一次把「想法」变成「可开工文档」的完整尝试。
+            </p>
+            <ul class="principle-list">
+              <li>规格先行</li>
+              <li>端到端交付</li>
+              <li>开源复用</li>
+              <li>中文优先</li>
+            </ul>
+          </div>
+
+          <div class="focus-cards">
+            <article class="focus-card spotlight reveal" style="--d:80ms">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.2 7.2l2.1 2.1M17.7 14.7l2.1 2.1M3 12h3M18 12h3M4.2 16.8l2.1-2.1M17.7 9.3l2.1-2.1"/><circle cx="12" cy="12" r="3.4"/></svg>
+              </div>
+              <h3>AI 工具链</h3>
+              <p>Agent Skill、演示文稿生成、可编辑中间格式与导出管线。</p>
+            </article>
+            <article class="focus-card spotlight reveal" style="--d:140ms">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4" width="19" height="13" rx="2.2"/><path d="M8 21h8M12 17v4"/><path d="m7.5 9.2 2.2 2.2-2.2 2.2M13 13.6h3.5"/></svg>
+              </div>
+              <h3>远程与桌面</h3>
+              <p>Electron、SSH、noVNC、SFTP，跨 macOS 与 Windows 的协作体验。</p>
+            </article>
+            <article class="focus-card spotlight reveal" style="--d:200ms">
+              <div class="focus-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M9.3 19V5M14.7 19v-7M20 19v-4"/><path d="M2.5 21.5h19"/></svg>
+              </div>
+              <h3>数学与应用</h3>
+              <p>Flask API、微信小程序、向量检索与 Docker 化的数据服务。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">SELECTED WORK / 精选项目</p>
+          <h2>正在打磨的开源作品</h2>
+          <p class="section-desc">从 AI 技能到远程工作台，再到学习与算法实践。更多仓库见 <a href="https://github.com/zMaliu?tab=repositories" target="_blank" rel="noopener">GitHub</a>。</p>
+        </header>
+
+        <div class="project-grid project-grid-featured">
+          <article class="project-card spotlight reveal" style="--d:60ms">
+            <div class="project-top">
+              <span class="project-kicker">Agent Skill · Python</span>
+              <a class="project-link" href="https://github.com/zMaliu/ppt-skill" target="_blank" rel="noopener" aria-label="在 GitHub 打开 ppt-skill">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+            <h3><a href="https://github.com/zMaliu/ppt-skill" target="_blank" rel="noopener">ppt-skill</a></h3>
+            <p>AI 演示文稿技能：生成可编辑的 PPTD 项目并导出真实 PPTX，附带本地浏览器编辑器，让 AI 出稿也能二次编辑。</p>
+            <div class="project-meta">
+              <span class="lang"><i class="dot py"></i>Python</span>
+              <span>MIT</span>
+              <span>PPTX 导出</span>
+              <span>浏览器编辑器</span>
+            </div>
+          </article>
+
+          <article class="project-card spotlight reveal" style="--d:120ms">
+            <div class="project-top">
+              <span class="project-kicker">Desktop · TypeScript</span>
+              <a class="project-link" href="https://github.com/zMaliu/MLremote" target="_blank" rel="noopener" aria-label="在 GitHub 打开 MLremote">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+            <h3><a href="https://github.com/zMaliu/MLremote" target="_blank" rel="noopener">MLremote</a></h3>
+            <p>把 SSH、远程桌面与 SFTP 收进一个工作台：Electron + noVNC 构建，覆盖 macOS 与 Windows，支持 ZeroTier 组网。</p>
+            <div class="project-meta">
+              <span class="lang"><i class="dot ts"></i>TypeScript</span>
+              <span>MIT</span>
+              <span>Electron</span>
+              <span>noVNC</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card spotlight reveal" style="--d:60ms">
+            <div class="project-top">
+              <span class="project-kicker">AI 学习 OS</span>
+              <a class="project-link" href="https://github.com/zMaliu/Karo" target="_blank" rel="noopener" aria-label="在 GitHub 打开 Karo">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+            <h3><a href="https://github.com/zMaliu/Karo" target="_blank" rel="noopener">Karo</a></h3>
+            <p>备考 AI 学习 OS 的初版框架：57 项功能规格书、Flask 接口框架与开发排期。</p>
+            <div class="project-meta"><span class="lang"><i class="dot py"></i>Python</span><span>Flask</span><span>规格书</span></div>
+          </article>
+
+          <article class="project-card spotlight reveal" style="--d:120ms">
+            <div class="project-top">
+              <span class="project-kicker">微信小程序 · 数学学习</span>
+              <a class="project-link" href="https://github.com/zMaliu/DeltaScope" target="_blank" rel="noopener" aria-label="在 GitHub 打开 DeltaScope">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+            <h3><a href="https://github.com/zMaliu/DeltaScope" target="_blank" rel="noopener">DeltaScope · 观微元</a></h3>
+            <p>面向数学学习的微信小程序：学习内容、每周一题、作答批改、论坛与知识图谱。</p>
+            <div class="project-meta"><span class="lang"><i class="dot py"></i>Python</span><span>Flask</span><span>MySQL</span><span>Docker</span></div>
+          </article>
+
+          <article class="project-card spotlight reveal" style="--d:180ms">
+            <div class="project-top">
+              <span class="project-kicker">校园项目 · 向量检索</span>
+              <a class="project-link" href="https://github.com/zMaliu/cat_divide" target="_blank" rel="noopener" aria-label="在 GitHub 打开 cat_divide">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </div>
+            <h3><a href="https://github.com/zMaliu/cat_divide" target="_blank" rel="noopener">cat_divide · 云护萌</a></h3>
+            <p>校园流浪猫数字化管理与智能识别：Flask + Milvus 向量检索 + 微信小程序。</p>
+            <div class="project-meta"><span class="lang"><i class="dot py"></i>Python</span><span>Milvus</span><span>Redis</span><span>★ 3</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stack">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">TOOLBOX / 技术栈</p>
+          <h2>常用工具与方法</h2>
+        </header>
+
+        <div class="stack-grid">
+          <div class="stack-group reveal">
+            <h3>语言</h3>
+            <ul class="chips">
+              <li>Python</li><li>TypeScript</li><li>JavaScript</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal" style="--d:80ms">
+            <h3>后端与数据</h3>
+            <ul class="chips">
+              <li>Flask</li><li>MySQL</li><li>Redis</li><li>Milvus</li><li>Docker</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal" style="--d:160ms">
+            <h3>桌面与远程</h3>
+            <ul class="chips">
+              <li>Electron</li><li>noVNC</li><li>SSH</li><li>SFTP</li><li>ZeroTier</li>
+            </ul>
+          </div>
+          <div class="stack-group reveal" style="--d:240ms">
+            <h3>AI 与内容</h3>
+            <ul class="chips">
+              <li>Agent Skill</li><li>PPTD</li><li>PPTX 生成</li><li>微信小程序</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <p class="eyebrow">GET IN TOUCH / 联系</p>
+          <h2>一起把想法做成产品</h2>
+          <p class="contact-desc">如果你对项目感兴趣，想合作、交流，或者只是想聊聊 AI 工具与远程协作，欢迎在 GitHub 上找到我。</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://github.com/zMaliu" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true" fill="currentColor"><path d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.57.1.78-.25.78-.55v-2.1c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.36.78 1.06.78 2.14v3.17c0 .3.2.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              在 GitHub 联系我
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/zMaliu?tab=repositories" target="_blank" rel="noopener">浏览全部仓库</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> zMaliu · 用 HTML / CSS / JavaScript 手写</p>
+      <div class="footer-links">
+        <a href="https://github.com/zMaliu/zMaliu.github.io" target="_blank" rel="noopener">站点源码</a>
+        <a href="#home" class="back-top">返回顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

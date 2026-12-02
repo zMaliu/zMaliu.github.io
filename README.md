@@ -1,0 +1,50 @@
+# zMaliu.github.io
+
+zMaliu 的个人主页源码。纯静态站点，零构建、零依赖。
+
+- 在线访问：<https://zmaliu.github.io>
+- 技术栈：手写 HTML / CSS / JavaScript
+- 托管：GitHub Pages（`main` 分支根目录）
+
+## 本地预览
+
+```bash
+python3 -m http.server 8000
+# 打开 http://localhost:8000
+```
+
+## 目录结构
+
+```
+.
+├── index.html          # 单页主页
+├── 404.html            # 自定义 404
+├── assets/
+│   ├── css/style.css   # 全部样式（含响应式与降低动效适配）
+│   ├── js/main.js      # 导航、滚动显现、卡片光效、数字动画
+│   └── img/            # 头像与 favicon
+├── robots.txt
+└── .nojekyll           # 跳过 Jekyll，直接按静态文件发布
+```
+
+## 改内容
+
+| 想改什么 | 改哪里 |
+| --- | --- |
+| 项目卡片、文案、技术栈 | `index.html` 对应区块 |
+| 首页轮播关键词 | `assets/js/main.js` 里的 `words` 数组 |
+| 统计数字 | `index.html` 中 `.stat-num` 的 `data-count` |
+| 主色调 | `assets/css/style.css` 顶部 `--cyan` / `--violet` 变量 |
+
+## 部署
+
+仓库 Settings → Pages：
+
+- Source: Deploy from a branch
+- Branch: `main` / `(root)`
+
+推送后 1–2 分钟内生效。
+
+## 许可
+
+站点代码可自由参考；文字、头像与项目内容归 zMaliu 所有。

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · 页面走丢了 · zMaliu</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#06070b">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <style>
+    .notfound {
+      position: relative;
+      z-index: 1;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      padding: 2rem 1.25rem;
+    }
+    .notfound-inner { max-width: 520px; }
+    .notfound .eyebrow { justify-content: center; }
+    .notfound .code {
+      font-size: clamp(5.5rem, 22vw, 9rem);
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -0.05em;
+      margin: 1rem 0 0.5rem;
+      background: linear-gradient(160deg, #67e8f9, #a78bfa);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .notfound p.desc { color: #a6b1c5; line-height: 1.9; margin-bottom: 2rem; }
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  <main class="notfound">
+    <div class="notfound-inner">
+      <p class="eyebrow">404 · PAGE NOT FOUND</p>
+      <h1 class="code">404</h1>
+      <p class="desc">这个页面好像不存在，或者已经被搬走了。<br>不如回首页看看正在做的项目。</p>
+      <a class="btn btn-primary" href="/">返回首页</a>
+    </div>
+  </main>
+</body>
+</html>
