@@ -3,229 +3,55 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>zMaliu · 个人主页</title>
-  <meta name="description" content="zMaliu 的个人主页：一些自己用得上的小项目。">
+  <title>zMaliu · 公开项目</title>
+  <meta name="description" content="zMaliu 的公开项目。">
   <meta name="author" content="zMaliu">
   <meta name="theme-color" content="#f7faf5">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/img/avatar.png">
   <link rel="canonical" href="https://zmaliu.github.io/">
-
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="zMaliu">
-  <meta property="og:title" content="zMaliu · 个人主页">
-  <meta property="og:description" content="做一些自己用得上的小工具。">
+  <meta property="og:title" content="zMaliu · 公开项目">
+  <meta property="og:description" content="zMaliu 的公开项目。">
   <meta property="og:url" content="https://zmaliu.github.io/">
   <meta property="og:image" content="https://zmaliu.github.io/assets/img/preview.png">
-  <meta property="og:image:width" content="1440">
-  <meta property="og:image:height" content="960">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://zmaliu.github.io/assets/img/preview.png">
-
   <link rel="stylesheet" href="assets/css/style.css">
-  <script>document.documentElement.classList.add('js');</script>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "zMaliu",
-    "url": "https://zmaliu.github.io/",
-    "image": "https://zmaliu.github.io/assets/img/avatar.png",
-    "sameAs": ["https://github.com/zMaliu"],
-    "description": "平时写一些小工具，主要用 Python，偶尔用 TypeScript。"
-  }
-  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到主要内容</a>
-  <div class="glow glow-a" aria-hidden="true"></div>
-  <div class="glow glow-b" aria-hidden="true"></div>
-
-  <header class="site-header" id="header">
+  <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="#top">zMaliu<span>.</span></a>
-
-      <nav class="nav" id="nav" aria-label="主导航">
-        <a href="#about">关于</a>
-        <a href="#projects">项目</a>
-        <a href="#contact">联系</a>
-        <a class="nav-ext" href="https://github.com/zMaliu" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-      </nav>
-
-      <button class="menu-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开菜单">
-        <span></span><span></span>
-      </button>
+      <a class="wordmark" href="/">zMaliu<span>.</span></a>
+      <a class="header-link" href="https://github.com/zMaliu" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="wrap hero-inner">
-        <div class="hero-top">
-          <p class="eyebrow reveal"><span class="dot" aria-hidden="true"></span>个人主页</p>
-          <div class="hero-id reveal" style="--d:80ms">
-            <img src="assets/img/avatar.png" alt="zMaliu 的头像" width="420" height="420">
-          </div>
-        </div>
+  <main class="wrap main">
+    <section class="projects">
+      <h1>公开项目</h1>
 
-        <div class="hero-main">
-          <h1 class="reveal" style="--d:60ms">zMaliu<span class="accent">.</span></h1>
-          <div class="hero-mid">
-            <p class="hero-lede reveal" style="--d:140ms">写一些自己用得上的<span class="mark">小工具</span>。</p>
-            <p class="hero-note reveal" style="--d:200ms">
-              主要写 Python，偶尔用 TypeScript。项目都开源在 GitHub。
-            </p>
-          </div>
-        </div>
-
-        <div class="hero-foot reveal" style="--d:260ms">
-          <div class="hero-links">
-            <a class="btn btn-primary" href="#projects">查看项目 <span aria-hidden="true">↓</span></a>
-            <a class="btn btn-ghost" href="https://github.com/zMaliu" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="wrap section-grid">
-        <div class="section-label">
-          <span class="section-index">01</span>
-          <h2>关于</h2>
-        </div>
-        <div class="section-body">
-          <p class="about-lead reveal">先做出来，再慢慢改好。</p>
-
-          <div class="about-cols">
-            <p class="reveal">
-              平时写一些小工具，大多是自己用得上的：演示文稿生成、远程连接、学习类小程序。
-            </p>
-            <p class="reveal" style="--d:100ms">
-              项目不算多，也谈不上精致，但会尽量把文档和代码写清楚，方便以后回头改。
-              技术上主要用 Python，偶尔写 TypeScript，对 AI 工具链、远程协作和数学应用比较感兴趣。
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" id="projects">
-      <div class="wrap section-grid">
-        <div class="section-label">
-          <span class="section-index">02</span>
-          <h2>项目</h2>
-        </div>
-        <div class="section-body">
-          <div class="project-list">
-            <article class="project reveal">
-              <a class="project-link" href="https://github.com/zMaliu/ppt-skill" target="_blank" rel="noopener">
-                <span class="project-index">01</span>
-                <span class="project-main">
-                  <span class="project-head">
-                    <h3 class="project-title">ppt-skill</h3>
-                    <span class="project-year">2026</span>
-                  </span>
-                  <span class="project-desc">生成可编辑 PPTD 并导出 PPTX 的 Agent 技能，附带本地编辑器。</span>
-                  <span class="project-meta"><span>Python</span><span>MIT</span></span>
-                </span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </a>
-            </article>
-
-            <article class="project reveal" style="--d:60ms">
-              <a class="project-link" href="https://github.com/zMaliu/MLremote" target="_blank" rel="noopener">
-                <span class="project-index">02</span>
-                <span class="project-main">
-                  <span class="project-head">
-                    <h3 class="project-title">MLremote</h3>
-                    <span class="project-year">2026</span>
-                  </span>
-                  <span class="project-desc">SSH、远程桌面与 SFTP 合一的 Electron 工作台。</span>
-                  <span class="project-meta"><span>TypeScript</span><span>MIT</span></span>
-                </span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </a>
-            </article>
-
-            <article class="project reveal" style="--d:100ms">
-              <a class="project-link" href="https://github.com/zMaliu/Karo" target="_blank" rel="noopener">
-                <span class="project-index">03</span>
-                <span class="project-main">
-                  <span class="project-head">
-                    <h3 class="project-title">Karo</h3>
-                    <span class="project-year">2026</span>
-                  </span>
-                  <span class="project-desc">备考学习 App 的初版框架：功能规格与 Flask 接口。</span>
-                  <span class="project-meta"><span>Python</span><span>Flask</span></span>
-                </span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </a>
-            </article>
-
-            <article class="project reveal" style="--d:140ms">
-              <a class="project-link" href="https://github.com/zMaliu/DeltaScope" target="_blank" rel="noopener">
-                <span class="project-index">04</span>
-                <span class="project-main">
-                  <span class="project-head">
-                    <h3 class="project-title">DeltaScope · 观微元</h3>
-                    <span class="project-year">2026</span>
-                  </span>
-                  <span class="project-desc">面向数学学习的微信小程序。</span>
-                  <span class="project-meta"><span>Python</span><span>Flask</span><span>MySQL</span></span>
-                </span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </a>
-            </article>
-
-            <article class="project reveal" style="--d:180ms">
-              <a class="project-link" href="https://github.com/zMaliu/cat_divide" target="_blank" rel="noopener">
-                <span class="project-index">05</span>
-                <span class="project-main">
-                  <span class="project-head">
-                    <h3 class="project-title">cat_divide · 云护萌</h3>
-                    <span class="project-year">2025</span>
-                  </span>
-                  <span class="project-desc">校园猫的识别与管理，用向量检索找相似。</span>
-                  <span class="project-meta"><span>Python</span><span>Milvus</span></span>
-                </span>
-                <span class="project-arrow" aria-hidden="true">↗</span>
-              </a>
-            </article>
-          </div>
-
-          <a class="text-link projects-more reveal" href="https://github.com/zMaliu?tab=repositories" target="_blank" rel="noopener">更多项目在 GitHub <span aria-hidden="true">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-contact" id="contact">
-      <div class="wrap section-grid">
-        <div class="section-label">
-          <span class="section-index">03</span>
-          <h2>联系</h2>
-        </div>
-        <div class="section-body">
-          <p class="contact-line reveal">欢迎交流<span class="accent">。</span></p>
-          <p class="contact-note reveal" style="--d:80ms">
-            对项目有想法、问题或建议，都可以在 GitHub 上留言。
-          </p>
-          <div class="contact-links reveal" style="--d:160ms">
-            <a class="btn btn-primary" href="https://github.com/zMaliu" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-            <a class="btn btn-ghost" href="https://github.com/zMaliu/zMaliu.github.io" target="_blank" rel="noopener">站点源码 <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </div>
+      <ul class="project-list">
+        <li class="project">
+          <a class="project-link" href="https://github.com/zMaliu/Karo" target="_blank" rel="noopener">
+            <span class="project-main">
+              <span class="project-head">
+                <h2 class="project-title">Karo</h2>
+                <span class="project-year">2026</span>
+              </span>
+              <span class="project-desc">备考 AI 学习 OS 的初版框架：57 项功能规格书、Flask 接口框架与开发排期。</span>
+              <span class="project-meta"><span>Python</span><span>Flask</span></span>
+            </span>
+            <span class="project-arrow" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ul>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <span>© <span id="year">2026</span> zMaliu</span>
-      <span>手写 HTML / CSS / JavaScript</span>
-      <a href="#top">返回顶部 ↑</a>
-    </div>
+    <div class="wrap">© <span id="year">2026</span> zMaliu</div>
   </footer>
-
-  <script src="assets/js/main.js" defer></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
